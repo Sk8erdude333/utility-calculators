@@ -1,14 +1,14 @@
 // Shows the newest version when online and the saved copy when offline or on a very slow connection.
 const PREFIX = "utility-calculators-";
-const CACHE = PREFIX + "5e7619a644b8";
+const CACHE = PREFIX + "db3a932a25a6";
 const FILES = [
   "./annualized-returns/app.js",
   "./annualized-returns/",
   "./bet-calculator/app.js",
   "./bet-calculator/",
-  "./icons/icon-192.png",
-  "./icons/icon-512.png",
-  "./icons/icon-maskable-512.png",
+  "./icons/logo-192.png",
+  "./icons/logo-512.png",
+  "./icons/logo-maskable-512.png",
   "./",
   "./manifest.webmanifest"
 ];
