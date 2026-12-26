@@ -1,0 +1,15 @@
+{
+  "name": "utility-calculators",
+  "private": true,
+  "scripts": {
+    "build": "node build.js",
+    "preview": "npm run build && python3 -m http.server 8080 --directory docs"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "order": 2,
+  "name": "Bet calculator",
+  "summary": "Convert odds and win chance, compare two bets, or check a bet's expected value.",
+  "symbol": "+/−",
+  "accent": "#3FB950",
+  "background": "#0A0D11"
+}

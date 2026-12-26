@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Annualized returns · Utility Calculators</title>
+<meta name="description" content="Turn a weekly, monthly, quarterly or six-month return into a yearly one. Includes practice problems.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1C1C1C">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/icon-192.png">
+<style>
+:root { color-scheme: dark; }
+body { margin: 0; background: #1C1C1C; }
+button, input { font-family: inherit; }
+.home { max-width: 460px; margin: 0 auto; padding: 6px 16px 0; font-family: system-ui, sans-serif; }
+.home a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 6px; color: #B4BBC2; font-size: 14px; text-decoration: none; }
+.home a:hover { color: #FFFFFF; }
+.home a:focus-visible { outline: 2px solid #04CDFF; border-radius: 6px; }
+</style>
+</head>
+<body>
+<nav class="home"><a href="../">‹&nbsp; All calculators</a></nav>
+<div id="root"></div>
+<script src="app.js"></script>
+<script>
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("../sw.js");
+</script>
+</body>
+</html>

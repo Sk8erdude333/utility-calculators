@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Utility Calculators</title>
+<meta name="description" content="A home for handy calculators.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#14171A">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<style>
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #14171A; color: #F1F3F5; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: clamp(28px, 8vw, 72px) 16px 40px; }
+h1 { margin: 0 0 24px; font-size: clamp(26px, 7vw, 36px); font-weight: 750; letter-spacing: -0.02em; line-height: 1.1; }
+ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); }
+li { display: flex; }
+.card { flex: 1; display: flex; align-items: center; gap: 16px; padding: 16px; background: #1E2327; border: 1px solid #2F363C; border-radius: 14px; color: inherit; text-decoration: none; }
+.card:hover { border-color: var(--accent); }
+.card:active { background: #252B30; }
+.card:focus-visible, #install:focus-visible { outline: 2px solid var(--accent, #F1F3F5); outline-offset: 2px; }
+.symbol { flex: none; width: 60px; height: 60px; display: grid; place-items: center; border-radius: 12px; background: var(--accent); color: #101316; font-size: 24px; font-weight: 800; }
+.text { display: grid; gap: 4px; }
+.name { font-size: 18px; font-weight: 650; }
+.summary { color: #A9B1B8; font-size: 14px; line-height: 1.45; }
+#install { margin-top: 24px; min-height: 48px; padding: 0 20px; border: 1px solid #4A535B; border-radius: 12px; background: transparent; color: inherit; font: inherit; font-weight: 600; cursor: pointer; }
+#install:hover { border-color: #F1F3F5; }
+#install[hidden] { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Utility Calculators</h1>
+  <ul>
+      <li>
+        <a class="card" href="annualized-returns/" style="--accent: #04CDFF">
+          <span class="symbol" aria-hidden="true">%</span>
+          <span class="text">
+            <span class="name">Annualized returns</span>
+            <span class="summary">Turn a weekly, monthly, quarterly or six-month return into a yearly one. Includes practice problems.</span>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a class="card" href="bet-calculator/" style="--accent: #3FB950">
+          <span class="symbol" aria-hidden="true">+/−</span>
+          <span class="text">
+            <span class="name">Bet calculator</span>
+            <span class="summary">Convert odds and win chance, compare two bets, or check a bet's expected value.</span>
+          </span>
+        </a>
+      </li>
+  </ul>
+  <button id="install" type="button" hidden>Install as an app</button>
+</main>
+<script>
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
+
+// The browser fires this only when the site can be installed and isn't yet
+const button = document.getElementById("install");
+let installPrompt = null;
+addEventListener("beforeinstallprompt", (event) => {
+  event.preventDefault();
+  installPrompt = event;
+  button.hidden = false;
+});
+button.addEventListener("click", () => {
+  button.hidden = true;
+  installPrompt.prompt();
+});
+addEventListener("appinstalled", () => { button.hidden = true; });
+</script>
+</body>
+</html>

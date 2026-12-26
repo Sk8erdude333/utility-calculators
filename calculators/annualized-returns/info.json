@@ -1,0 +1,8 @@
+{
+  "order": 1,
+  "name": "Annualized returns",
+  "summary": "Turn a weekly, monthly, quarterly or six-month return into a yearly one. Includes practice problems.",
+  "symbol": "%",
+  "accent": "#04CDFF",
+  "background": "#1C1C1C"
+}
