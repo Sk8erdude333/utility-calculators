@@ -1,7 +1,7 @@
 {
   "id": "./",
   "name": "Utility Calculators",
-  "short_name": "Calculators",
+  "short_name": "Utility Calcs",
   "description": "A home for handy calculators.",
   "start_url": "./",
   "scope": "./",

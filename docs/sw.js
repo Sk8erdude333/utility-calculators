@@ -1,6 +1,6 @@
 // Shows the newest version when online and the saved copy when offline or on a very slow connection.
 const PREFIX = "utility-calculators-";
-const CACHE = PREFIX + "cfdb2ab0a80e";
+const CACHE = PREFIX + "5e7619a644b8";
 const FILES = [
   "./annualized-returns/app.js",
   "./annualized-returns/",
